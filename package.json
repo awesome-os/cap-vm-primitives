@@ -1,0 +1,18 @@
+{
+  "name": "@awesome-os/cap-vm-primitives",
+  "version": "0.0.0-t69d7a6d1.3c841ca9.fad95197.0",
+  "type": "module",
+  "description": "Standalone zero-dependency VM primitives for Awesome-OS: ivshmem/SharedArrayBuffer frame bridge, IOMMU/VFIO passthrough verifier & QEMU launch spec synthesizer, host preflight audit, and Chrome fleet classifier.",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts",
+    "./ivshmem": "./src/ivshmem-bridge.mts",
+    "./vfio": "./src/vfio-passthrough.mts",
+    "./preflight": "./src/preflight.host.mts",
+    "./chrome-fleet": "./src/chrome-fleet.host.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mts"
+  },
+  "license": "Apache-2.0"
+}

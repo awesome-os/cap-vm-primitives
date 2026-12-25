@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-vm-primitives",
+  "name": "Awesome-OS VM Primitives Capability",
+  "version": "0.0.0-t69d7a6d1.3c841ca9.fad95197.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "Zero-dependency, erasableSyntaxOnly VM primitives extracted from b8g-vm-manager: seqlock ivshmem/SharedArrayBuffer frame bridge, atomic IOMMU/VFIO passthrough verifier & QEMU launch spec synthesizer, test-box preflight audit with inlined kernel defconfig gate, and host Chrome process fleet classifier.",
+  "kinds": [
+    "runtime",
+    "vm",
+    "diagnostics"
+  ],
+  "isolation": "section",
+  "zone": "runtime",
+  "plane": "core",
+  "specialize": false,
+  "defaultProfile": "x86_64-v3-b8g_v1@dispatch",
+  "provides": [
+    "vm.ivshmem.createBridge",
+    "vm.vfio.verifyIommu",
+    "vm.qemu.buildLaunchSpec",
+    "vm.preflight.run",
+    "vm.preflight.verifyDefconfig",
+    "vm.chromeFleet.classify",
+    "vm.chromeFleet.summarize",
+    "vm.chromeFleet.probe",
+    "vm.chromeFleet.terminate"
+  ],
+  "requires": [],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "capability": "src/capability.mts"
+  },
+  "triplet": {
+    "abi": "69d7a6d1",
+    "signature": "3c841ca9",
+    "impl": "fad95197"
+  }
+}
